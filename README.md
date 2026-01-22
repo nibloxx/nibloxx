@@ -1,4 +1,4 @@
-# 🌐 Niblox
+ Niblox Solutions  
 
 [![Website](https://img.shields.io/badge/Website-niblox.org-blue)](https://niblox.org)
 [![Tech Stack](https://img.shields.io/badge/Tech-React%20|%20Next.js%20|%20Angular%20|%20Node.js-lightgrey)]()
@@ -43,7 +43,6 @@ Our mission: **Turn innovative ideas into high-performance digital products that
 ---
 
 ## 🔗 Contact Us
-
 - 🌐 [Website](https://niblox.org)  
 
 ---
